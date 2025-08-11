@@ -23,7 +23,7 @@ public class Product {
     private String brand;
     private String category;
 
-    private Date release_date;
+    private Date releaseDate;
     private boolean available;
     private int quantity;
 

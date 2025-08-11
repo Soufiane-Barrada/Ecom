@@ -9,7 +9,7 @@ const AddProduct = () => {
     price: "",
     category: "",
     quantity: "",
-    release_date: "",
+    releaseDate: "",
     available: false,
   });
   const [image, setImage] = useState(null);
@@ -152,10 +152,10 @@ const AddProduct = () => {
           <input
             type="date"
             className="form-control"
-            value={product.release_date}
-            name="release_date"
+            value={product.releaseDate}
+            name="releaseDate"
             onChange={handleInputChange}
-            id="release_date"
+            id="releaseDate"
           />
         </div>
         {/* <input className='image-control' type="file" name='file' onChange={(e) => setProduct({...product, image: e.target.files[0]})} />
